@@ -17,7 +17,13 @@ Il illustre les concepts suivants :
 ## **Vidéo de démonstration :**
 Une vidéo montrant le fonctionnement du script est disponible ici : 
 
+- démo du programme :
+
 https://github.com/user-attachments/assets/22fa8c2c-9b4b-4149-881d-52c1600dafff
+
+- démo multithreading :
+
+https://github.com/user-attachments/assets/8e2af864-291d-49b8-adcb-a35a193a8dff
 
 
 
