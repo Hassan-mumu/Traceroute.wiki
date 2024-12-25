@@ -9,13 +9,17 @@ Il illustre les concepts suivants :
 ---
 
 ## **Scripts :**
-- [[Lien vers le script serveur](https://github.com/%3Cvotre-utilisateur%3E/%3Cnom-du-repository%3E/blob/main/server.py)](https://github.com/<votre-utilisateur>/<nom-du-repository>/blob/main/server.py)
-- [[Lien vers le script client](https://github.com/%3Cvotre-utilisateur%3E/%3Cnom-du-repository%3E/blob/main/client.py)](https://github.com/<votre-utilisateur>/<nom-du-repository>/blob/main/client.py)
+- [Lien vers le script client](https://github.com/Hassan-mumu/Traceroute/blob/main/client.py)
+- [Lien vers le script  serveur](https://github.com/Hassan-mumu/Traceroute/blob/main/server.py)
 
 ---
 
 ## **Vidéo de démonstration :**
 Une vidéo montrant le fonctionnement du script est disponible ici : 
+
+https://github.com/user-attachments/assets/22fa8c2c-9b4b-4149-881d-52c1600dafff
+
+
 
 ---
 
